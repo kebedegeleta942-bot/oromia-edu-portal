@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Oromia Education Bureau (placeholder logo — replace with official artwork)</title>
+  <circle cx="32" cy="32" r="30" fill="#ffffff" stroke="#e8b800" stroke-width="3"/>
+  <circle cx="32" cy="32" r="25" fill="#1a7a4c"/>
+  <path d="M32 14 L38 26 L51 27 L41 35 L44 48 L32 41 L20 48 L23 35 L13 27 L26 26 Z" fill="#e8b800"/>
+  <text x="32" y="58" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="7" fill="#1a7a4c" font-weight="700">OROMIA EDU</text>
+</svg>

@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+backend/uploads/payment_proofs/*
+!backend/uploads/payment_proofs/.gitkeep
+backend/uploads/materials/*
+!backend/uploads/materials/.gitkeep
+backend/uploads/teacher_ids/*
+!backend/uploads/teacher_ids/.gitkeep
+dist/
+.DS_Store
